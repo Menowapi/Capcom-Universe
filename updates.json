@@ -78,6 +78,13 @@
                         "sha256":  "06511705EE85F1B9B1B918D75D0EA2963486A5A323E698AEE40D3198F5A7BBF3",
                         "size":  12540,
                         "notes":  "Fix: Saki: her TYPE A assist (Positron Cannon) now hits"
+                    },
+                    {
+                        "name":  "CU Update 2026-11-28 2059",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202611282059/CU-Update-2026-11-28-2059.zip",
+                        "sha256":  "93D4C587947EF9CF24C7EB30A887CCB3082E884BE21CE739F6482B3ACFF83509",
+                        "size":  8624409,
+                        "notes":  "Fix: Arcade: F4 and Rematch use the normal assist select and VS screen again, so the CPU waits for FIGHT (the fast restart is for Versus only)"
                     }
                 ]
 }
