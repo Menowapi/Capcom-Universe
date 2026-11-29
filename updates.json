@@ -85,6 +85,13 @@
                         "sha256":  "93D4C587947EF9CF24C7EB30A887CCB3082E884BE21CE739F6482B3ACFF83509",
                         "size":  8624409,
                         "notes":  "Fix: Arcade: F4 and Rematch use the normal assist select and VS screen again, so the CPU waits for FIGHT (the fast restart is for Versus only)"
+                    },
+                    {
+                        "name":  "CU Update 2026-11-28 2151",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202611282151/CU-Update-2026-11-28-2151.zip",
+                        "sha256":  "E839E1CCE2660EB8F0AA1060A233C9753EDED4E88B01BE1D6AF869F6023CD7D1",
+                        "size":  8624384,
+                        "notes":  "Fix: Training: F4 and Rematch restart fast again with the same assists (like Versus)"
                     }
                 ]
 }
