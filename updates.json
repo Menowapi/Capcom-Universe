@@ -106,6 +106,13 @@
                         "sha256":  "8DA376F444A8074A54759CD1E74711A6F38876451B4CF02AC9895E7D89BAD6AC",
                         "size":  47625,
                         "notes":  "Change: Tag Settings no longer has a Rounds to Win option; the number of rounds in tag matches is now fixed."
+                    },
+                    {
+                        "name":  "CU Update 2026-11-29 1937",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202611291937/CU-Update-2026-11-29-1937.zip",
+                        "sha256":  "19F6482BB3B60FA0507026698E49FAC2F810012486B45A4C27F389BDD32E4F77",
+                        "size":  53359,
+                        "notes":  "Change: Tag matches are now always 1 round for everyone, and the round count can no longer be changed."
                     }
                 ]
 }
