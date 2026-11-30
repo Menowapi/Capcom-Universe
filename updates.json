@@ -99,6 +99,13 @@
                         "sha256":  "35FB8153DBDB6B935E06E637845D24222B97CBECE7030B37DC99383D122171A5",
                         "size":  8791529,
                         "notes":  "New: Redesigned debug screen (Ctrl+D): player info cards under the lifebars, a detail box for the selected character or helper, and an engine info strip, all on dark backings so they are easy to read over any stage.\nNew: Debug screen: Ctrl+H turns the name tags on characters and helpers on or off (off by default).\nFix: Debug screen: long text from characters (helper names, clipboard, console warnings) now stays inside its box, and the selected helper is always shown in the helper list."
+                    },
+                    {
+                        "name":  "CU Update 2026-11-29 1936",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202611291936/CU-Update-2026-11-29-1936.zip",
+                        "sha256":  "8DA376F444A8074A54759CD1E74711A6F38876451B4CF02AC9895E7D89BAD6AC",
+                        "size":  47625,
+                        "notes":  "Change: Tag Settings no longer has a Rounds to Win option; the number of rounds in tag matches is now fixed."
                     }
                 ]
 }
