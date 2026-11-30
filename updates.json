@@ -110,8 +110,8 @@
                     {
                         "name":  "CU Update 2026-11-29 1937",
                         "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202611291937/CU-Update-2026-11-29-1937.zip",
-                        "sha256":  "19F6482BB3B60FA0507026698E49FAC2F810012486B45A4C27F389BDD32E4F77",
-                        "size":  53359,
+                        "sha256":  "E5FB339BD5AE187E336CAF2B4BB0462EA15997E17416D48C5933EDE713A6DF93",
+                        "size":  92418,
                         "notes":  "Change: Tag matches are now always 1 round for everyone, and the round count can no longer be changed."
                     }
                 ]
