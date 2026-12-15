@@ -113,6 +113,13 @@
                         "sha256":  "E5FB339BD5AE187E336CAF2B4BB0462EA15997E17416D48C5933EDE713A6DF93",
                         "size":  92418,
                         "notes":  "Change: Tag matches are now always 1 round for everyone, and the round count can no longer be changed."
+                    },
+                    {
+                        "name":  "CU Update 2026-12-14 2334",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202612142334/CU-Update-2026-12-14-2334.zip",
+                        "sha256":  "F4BD271A4D7902507182ECBB2CC223352F04DF24753A1628BB36B1E706FB4C6E",
+                        "size":  109849239,
+                        "notes":  "Fix: Rose animations fixed.\nChange: Rose visual effects replaced.  Forgotten Sanctuary updated.  Paradise Dome updated."
                     }
                 ]
 }
