@@ -120,6 +120,13 @@
                         "sha256":  "F4BD271A4D7902507182ECBB2CC223352F04DF24753A1628BB36B1E706FB4C6E",
                         "size":  109849239,
                         "notes":  "Fix: Rose animations fixed.\nChange: Rose visual effects replaced.  Forgotten Sanctuary updated.  Paradise Dome updated."
+                    },
+                    {
+                        "name":  "CU Update 2026-12-16 0013",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202612160013/CU-Update-2026-12-16-0013.zip",
+                        "sha256":  "6FCC80D536FFFF842449173F997361A5037C0E846D2BD0A8BDF7FA93978E24C9",
+                        "size":  26107908,
+                        "notes":  "Fixed: Assist Select Portraits being too big on the new stages\nFixed: Rose\u0027s soul spark animations sometimes played the wrong animations during soul illusion\nFixed: Rose soul spiral effects not disappearing when canceling the move.\nChanged: Rose\u0027s after images are no longer different colors during soul illusion\nFixed: Rose\u0027s aura soul throw effects not displaying"
                     }
                 ]
 }
