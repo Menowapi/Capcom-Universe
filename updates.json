@@ -127,6 +127,13 @@
                         "sha256":  "6FCC80D536FFFF842449173F997361A5037C0E846D2BD0A8BDF7FA93978E24C9",
                         "size":  26107908,
                         "notes":  "Fixed: Assist Select Portraits being too big on the new stages\nFixed: Rose\u0027s soul spark animations sometimes played the wrong animations during soul illusion\nFixed: Rose soul spiral effects not disappearing when canceling the move.\nChanged: Rose\u0027s after images are no longer different colors during soul illusion\nFixed: Rose\u0027s aura soul throw effects not displaying"
+                    },
+                    {
+                        "name":  "CU Update 2026-12-17 2039",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202612172039/CU-Update-2026-12-17-2039.zip",
+                        "sha256":  "EE9AF891663811BC367DE8F7C10DF3E47079DF691E9E7AF00D4B0D74C0ADD3F8",
+                        "size":  9932604,
+                        "notes":  "Changed: Sakura\u0027s visual effects have been updated\nFixed: Rose\u0027s soul drill assist blue flames are the correct size now."
                     }
                 ]
 }
