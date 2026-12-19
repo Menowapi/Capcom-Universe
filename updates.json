@@ -134,6 +134,13 @@
                         "sha256":  "EE9AF891663811BC367DE8F7C10DF3E47079DF691E9E7AF00D4B0D74C0ADD3F8",
                         "size":  9932604,
                         "notes":  "Changed: Sakura\u0027s visual effects have been updated\nFixed: Rose\u0027s soul drill assist blue flames are the correct size now."
+                    },
+                    {
+                        "name":  "CU Update 2026-12-19 0214",
+                        "url":  "https://github.com/Menowapi/Capcom-Universe/releases/download/u202612190214/CU-Update-2026-12-19-0214.zip",
+                        "sha256":  "661CC9DA7BD737947FC905CA7F5EB6712492E9B76DE4325DF59F3F68C0BAB227",
+                        "size":  1344160,
+                        "notes":  "All character life values have been reduced by 8%"
                     }
                 ]
 }
